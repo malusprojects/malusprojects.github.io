@@ -1,0 +1,192 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MalusProjects · Projetos e ferramentas</title><style>*{box-sizing:border-box}
+:root{color-scheme:dark;--green:#b3fa52;--line:#292b2e;--dim:#aaaeb4;--mono:Consolas,monospace;font:16px "Segoe UI",Arial,sans-serif;color:#f7f8fa;background:#0a0b0d}
+body,h1,h2,h3,p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{cursor:pointer;text-decoration:none;transition:.18s}
+button{background:none;border:0;padding:0}
+button:hover,a:hover{filter:brightness(1.18)}
+svg{width:20px;height:20px;flex:none;vertical-align:middle}
+.brand,.row,nav,.primary,.secondary,.status,.tag{display:flex;align-items:center;gap:10px}
+.brand{font-size:1.55rem;letter-spacing:-1.2px;font-weight:700}
+.brand svg{width:37px;height:37px;color:var(--green)}
+.tag,.status,.meta,code{font: .81rem var(--mono);color:var(--green)}
+.tag{letter-spacing:1.7px;text-transform:uppercase}
+h1{font-size:clamp(3.75rem,5.65vw,7rem);letter-spacing:-.065em;line-height:1.01;margin:22px 0;font-weight:600}
+em{color:var(--green);font-style:normal}
+p{color:var(--dim);line-height:1.6}
+.intro p{max-width:390px;font-size:1.125rem;color:#bcbfc1}
+.row{justify-content:space-between}
+.status,.meta{color:var(--dim)}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px #abff6099}
+.auth{display:grid;place-items:center;padding:48px 6vw}
+.box{width:min(100%,402px);min-width:0}
+.badge{background:#b3fa520c;color:var(--green);border:1px solid #b3fa5230;border-radius:13px;width:50px;height:50px;display:grid;place-items:center;margin-bottom:24px}
+.badge svg{width:25px;height:25px}
+h2{font-size:2.1rem;letter-spacing:-.045em;font-weight:600;margin-bottom:7px}
+form{display:grid;gap:21px;margin-top:32px}
+label{display:grid;gap:9px;font-size:.92rem;font-weight:500;min-width:0}
+.field{position:relative;display:flex;align-items:center;color:#94979e}
+.field>svg{position:absolute;left:16px}
+input,textarea,select{border-radius:9px;background:#121316;border:1px solid #303236;width:100%;min-width:0;padding:14px;font-size:1rem;font-weight:400;outline:none;color:white}
+.field input{padding:16px 46px}
+input:focus,textarea:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px #adff480b}
+input::placeholder{color:#82858d}
+.field button{position:absolute;right:15px;color:#94979e}
+.primary,.secondary{justify-content:center;padding:13px 18px;border-radius:9px;font-weight:600;font-size:.94rem;background:var(--green);color:#0a1005}
+.primary:hover{box-shadow:0 3px 24px #b3fa5220;filter:brightness(1.06)}
+form .primary{min-height:52px;margin-top:6px;font-size:1rem}
+button:disabled{opacity:.55;cursor:wait}
+.secondary{background:#191b1e;border:1px solid var(--line);color:#eee}
+.switch{text-align:center;margin-top:29px;padding-top:26px;border-top:1px solid var(--line);font-size:.94rem}
+.switch button{color:var(--green);font-weight:600;margin-left:4px}
+.error,.danger{color:#ff9898;font-size:.9rem}
+.error:empty{display:none}
+.wrap{max-width:1160px;margin:auto;padding:0 28px}
+header{padding:24px 0;flex-wrap:wrap}
+nav{gap:24px;border-bottom:1px solid var(--line);overflow:auto}
+nav button{padding:18px 0;color:var(--dim);border-bottom:2px solid transparent}
+nav .active{color:var(--green);border-color:currentColor}
+.head{margin:52px 0 28px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:18px}
+article,.empty,dialog{border:1px solid var(--line);background:#111215;border-radius:16px;padding:26px;overflow-wrap:anywhere}
+article{display:flex;flex-direction:column;gap:16px;margin-bottom:16px}
+article p{white-space:pre-wrap;flex:1}
+article .row{flex-wrap:wrap}
+.empty{padding:68px 20px;text-align:center;grid-column:1/-1}
+.empty .badge{margin:0 auto 20px}
+h3{font-size:1.3rem;letter-spacing:-.03em}
+dialog{width:min(94vw,480px);color:white}
+dialog::backdrop{background:#000b;backdrop-filter:blur(6px)}
+dialog form{gap:14px;margin-top:22px}
+textarea{resize:vertical}
+[hidden]{display:none!important}
+body{background:#070809;min-height:100svh}
+.landing{overflow:hidden;background:radial-gradient(ellipse at 76% 26%,#141c1280,transparent 36%)}
+.wrap{max-width:1320px;padding:0 5%}
+header{border-bottom:1px solid #ffffff14;padding:22px 0}
+.brand{gap:9px;font-weight:650;letter-spacing:-1.25px}
+.brand svg{width:34px}
+.links,.choices{display:flex;align-items:center;gap:32px}
+.links a,footer a{color:#b7babd;font-size:.96rem}
+.links a:hover,footer a:hover,.links a:first-child,.info{color:var(--green)}
+.secondary{background:#ffffff05;border-color:#ffffff29}
+.secondary:hover{background:#ffffff12}
+header .secondary{padding:11px 20px}
+header .secondary svg{width:16px}
+.splash{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(60px,6vw,104px) 0}
+.copy{z-index:1}
+.tag{font-size:.85rem;letter-spacing:1.3px}
+h1{font-size:clamp(3.5rem,6.2vw,6.1rem);font-weight:650;line-height:1.015;margin:22px 0 25px}
+.copy p{font-size:clamp(1rem,1.3vw,1.2rem);max-width:490px;color:#b1b4b7;line-height:1.65}
+.choices{margin-top:34px;gap:14px}
+.choices button{padding:16px 24px;font-size:1rem}
+.visual{position:relative;isolation:isolate}
+.visual:before{content:"";position:absolute;inset:-20%;background:radial-gradient(#a4b99e52 .8px,transparent 1px) 0 0/19px 19px;mask-image:radial-gradient(ellipse,#000,transparent 70%);z-index:-1}
+.machine{width:110%;margin:-5% -5%;height:auto;overflow:visible}
+@media(prefers-reduced-motion:no-preference){.float{animation:lift 6s ease-in-out infinite}.lid{animation:lift 6s ease-in-out infinite reverse}}
+@keyframes lift{50%{transform:translateY(-13px)}}
+.features{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #27292a;background:linear-gradient(120deg,#121415,#0c0e0f);padding:34px 0;border-radius:20px}
+.features>div{padding:0 clamp(20px,3vw,46px)}
+.features>div+div{border-left:1px solid var(--line)}
+.features svg{color:var(--green);width:29px;height:29px;margin-bottom:18px}
+.features p{margin-top:10px}
+#duvidas{max-width:810px;margin:100px auto}
+#duvidas h2{margin-bottom:30px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{font-size:1.1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary:after{content:'+';color:var(--green)}
+details[open] summary:after{content:'−'}
+details p{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:35px 0}
+dialog{padding:30px;background:#0e0f11}
+dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}
+.box,.detail{margin:32px auto 0}
+.detail p{white-space:pre-wrap;margin:10px 0 22px}
+.detail h3{font-size:1rem;margin-top:20px}
+.info{text-align:left;align-self:start}
+.info:hover{text-decoration:underline}
+#search{margin-bottom:25px;max-width:480px}
+.grid article p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;flex:auto}
+.grid article{background:linear-gradient(145deg,#16191b,#0d0f11)}
+.grid article:hover{border-color:#b3fa5255}
+.grid article code{background:#b3fa520e;padding:8px 12px;border-radius:8px}
+.grid article .row:last-child{border-top:1px solid var(--line);padding-top:18px}
+.empty{background:radial-gradient(ellipse at top,#182112,#0e1011 70%);border-style:dashed}
+@media(max-width:900px){
+ .wrap{padding:0 5%}.choices button{padding:14px 16px}.links{gap:18px}.splash{grid-template-columns:55% 45%}
+}
+@media(max-width:740px){
+ .links,header .meta{display:none}
+ header{padding:16px 0}
+ .brand{font-size:1.26rem;gap:6px}.brand svg{width:28px;height:30px}
+ header .secondary{padding:9px 13px;font-size:.9rem}
+ .splash{display:flex;flex-direction:column;padding:44px 0 24px}
+ .copy{width:100%}.tag{font-size:.75rem}
+ h1{font-size:clamp(2.75rem,11.8vw,4.6rem);margin:15px 0 18px}
+ .copy p{font-size:1rem;max-width:100%}
+ .choices{margin-top:23px;gap:10px}.choices button{padding:14px 10px;font-size:.9rem;flex:1}.choices .primary{flex:1.5}
+ .visual{width:min(94%,430px);margin:26px 0 0}
+ .machine{width:100%;margin:0}
+ .features{display:block;padding:0 24px}
+ .features>div{padding:25px 0}.features>div+div{border:0;border-top:1px solid var(--line)}
+ #duvidas{margin:58px auto}
+ nav{gap:18px}nav button{font-size:.9rem}.head{margin:30px 0 18px;gap:20px}
+ h2{font-size:1.75rem}dialog{padding:20px}
+ footer{flex-wrap:wrap}article{padding:20px}
+}
+
+.otp{font:600 1.65rem var(--mono);text-align:center;letter-spacing:.4em;color:var(--green)}#change{display:block;margin:16px auto;color:var(--dim)}
+
+
+#projetos,.about{padding:48px 0;border-top:1px solid #292c30;scroll-margin-top:20px}.about p{max-width:720px}.tag+h2{margin-top:14px}#palette{display:grid;grid-template-columns:repeat(5,1fr);margin:24px 0;gap:8px}#palette button{height:170px;border-radius:12px;display:grid;align-items:end;padding:12px}#palette span{background:#101114;color:white;font:1rem Consolas,monospace;border-radius:7px;padding:9px}#notice{color:var(--green)}.choices a{padding:15px 18px}
+@media(max-width:620px){#palette{grid-template-columns:1fr}#palette button{height:66px;justify-items:start;align-items:center}.choices a,header a.secondary{padding:12px;font-size:.86rem}.choices{flex-wrap:wrap}}
+</style></head><body><main><div class="landing" id="inicio"><div class="wrap">
+ <header class="row"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg><span>Malus<em>Projects</em></span></div><div class="links"><a href="#inicio">Início</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></div><a class="secondary" href="https://malusprojects-production.up.railway.app/">Portal de membros</a></header>
+ <section class="splash"><div class="copy"><div class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 6l6 6-6 6 M12 18h8"/></svg> Portal do desenvolvedor</div>
+ <h1>Explore meus<br><em>projetos.</em></h1>
+ <p>Desenvolvo ferramentas para quem cria interfaces e escreve código. Experimente o PixelKit aqui e conheça o portal onde publico as versões dos meus aplicativos.</p>
+ <div class="choices"><a class="primary" href="#projetos">Ver projetos</a><a class="secondary" href="https://malusprojects-production.up.railway.app/">Acessar portal</a></div></div>
+ <div class="visual"><svg class="machine" viewBox="0 0 640 550" fill="none" aria-hidden="true">
+ <defs>
+ <linearGradient id="metal"><stop stop-color="#43484a"/><stop offset=".035" stop-color="#232629"/><stop offset=".44" stop-color="#101214"/><stop offset=".50" stop-color="#303437"/><stop offset=".57" stop-color="#16191a"/><stop offset=".95" stop-color="#07090a"/><stop offset="1" stop-color="#404547"/></linearGradient>
+ <linearGradient id="face" x2=".85" y2="1"><stop stop-color="#464b4c"/><stop offset=".48" stop-color="#202425"/><stop offset="1" stop-color="#090b0c"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#939c94"/><stop offset=".26" stop-color="#44484b"/><stop offset=".53" stop-color="#a9b1b5"/><stop offset=".68" stop-color="#3a3c40"/><stop offset="1" stop-color="#73797a"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#92e938"/><stop offset=".2" stop-color="#4f9907"/><stop offset=".5" stop-color="#dcffa3"/><stop offset=".85" stop-color="#77e019"/><stop offset="1" stop-color="#e0ffae"/></linearGradient>
+ <filter id="shine" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+ <pattern id="dots" width="10" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#eef" opacity=".15"/></pattern>
+ <g id="plate"><path d="M97 164 L97 194 Q97 201 110 208 L298 310 Q320 322 342 310 L530 208 Q543 201 543 194 L543 164Z" fill="url(#metal)" stroke="#484c4c"/><path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" fill="url(#dots)"/>
+ <path d="M126 202l33 18" stroke="#afff51" stroke-width="4" stroke-linecap="round"/>
+ <path d="M395 257v12" stroke="#000" stroke-width="3"/><path d="M401 253.75v12" stroke="#000" stroke-width="3"/><path d="M407 250.5v12" stroke="#000" stroke-width="3"/><path d="M413 247.25v12" stroke="#000" stroke-width="3"/><path d="M419 244v12" stroke="#000" stroke-width="3"/><path d="M425 240.75v12" stroke="#000" stroke-width="3"/><path d="M431 237.5v12" stroke="#000" stroke-width="3"/><path d="M437 234.25v12" stroke="#000" stroke-width="3"/><path d="M443 231v12" stroke="#000" stroke-width="3"/><path d="M449 227.75v12" stroke="#000" stroke-width="3"/><path d="M455 224.5v12" stroke="#000" stroke-width="3"/><path d="M461 221.25v12" stroke="#000" stroke-width="3"/><path d="M467 218v12" stroke="#000" stroke-width="3"/><path d="M473 214.75v12" stroke="#000" stroke-width="3"/><path d="M479 211.5v12" stroke="#000" stroke-width="3"/><path d="M485 208.25v12" stroke="#000" stroke-width="3"/><path d="M491 205v12" stroke="#000" stroke-width="3"/><path d="M497 201.75v12" stroke="#000" stroke-width="3"/><path d="M503 198.5v12" stroke="#000" stroke-width="3"/></g>
+ </defs>
+ <g stroke="#91fa44" opacity=".37" stroke-dasharray="4 6"><path d="M320 8V530M13 117L624 449M13 448L624 117M97 104V435M543 104V435"/></g>
+ <g fill="#b7ff66"><circle cx="97" cy="104" r="3"/><circle cx="543" cy="435" r="3"/><circle cx="543" cy="104" r="3"/><circle cx="97" cy="435" r="3"/><circle cx="320" cy="518" r="3"/><circle cx="590" cy="136" r="3"/><circle cx="54" cy="425" r="3"/></g>
+ <g class="float"><use href="#plate" y="177"/><path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" transform="translate(0 167)" fill="#96ff38" filter="url(#shine)" opacity=".6"/>
+ <use href="#plate" y="111"/><g transform="translate(32 81) scale(.9)">
+ <path d="M97 164 L97 194 Q97 201 110 208 L298 310 Q320 322 342 310 L530 208 Q543 201 543 194 L543 164Z" fill="#abff32" filter="url(#shine)"/><path d="M97 164 L97 194 Q97 201 110 208 L298 310 Q320 322 342 310 L530 208 Q543 201 543 194 L543 164Z" fill="url(#neon)"/><path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" fill="#b3ff46" stroke="#eeffc3" stroke-width="3"/></g>
+ <g class="lid"><use href="#plate" y="6"/><path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" transform="translate(32 22) scale(.9)" stroke="#eff" opacity=".2"/>
+ <g transform="matrix(1 .54 -1 .54 320 170)" stroke="#b3ff45" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+ <path id="code" d="M-38 -31L-70 0 -38 31M16 -49L-16 49M38 -31L70 0 38 31"/><use href="#code" filter="url(#shine)" opacity=".6"/></g></g></g></svg></div></section>
+ <section id="projetos"><div class="tag">JavaScript · Ferramenta de design</div><h2>PixelKit</h2><p>Teste combinações de cores para sua próxima interface. Clique numa cor para copiar o código HEX.</p><div id="palette"></div><div class="row"><button class="primary" id="generate">Nova paleta</button><span id="notice" role="status"></span></div></section>
+<section class="about"><div class="tag">Node.js · SQLite</div><h2>MalusProjects</h2><p>Criei este portal para distribuir meus aplicativos e conversar com quem os usa. Cada projeto reúne instruções, arquivos de código e versões anteriores. A área de membros exige uma conta verificada por e-mail.</p></section><section id="como" class="features">
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 5h7l2 3h11v12H2Z"/></svg><h3>Explore o código</h3><p>Leia o README, navegue pelos arquivos publicados e acompanhe as alterações de cada projeto.</p></div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg><h3>Baixe os arquivos</h3><p>Confira a versão e faça o download pelo portal ou pelo link indicado no projeto.</p></div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4v6h6 M3 10a9 9 0 1 1 1 7 M12 7v5l4 2"/></svg><h3>Participe das discussões</h3><p>Abra uma issue para sugerir melhorias, tirar dúvidas ou relatar um erro. Acompanhe as respostas no projeto.</p></div>
+ </section>
+ <section id="duvidas"><h2>Dúvidas frequentes</h2>
+ <details><summary>Como faço para acessar os projetos?</summary><p>No portal de membros, selecione Criar conta e informe um e-mail e uma senha de pelo menos 10 caracteres. Confirme o código enviado por e-mail. Se já tem uma conta, clique em Entrar.</p></details>
+ <details><summary>Preciso instalar o MalusProjects?</summary><p>Você acessa o portal pelo navegador. Cada aplicativo tem seus próprios requisitos. Consulte os detalhes do projeto antes de baixar.</p></details>
+ <details><summary>Como sei se há uma nova versão?</summary><p>No portal de membros, consulte as publicações em Atualizações e compare a versão indicada no catálogo com a que você usa.</p></details></section>
+ <footer class="row"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg><span>Malus<em>Projects</em></span></div><a href="#inicio">Voltar ao início</a></footer></div></div></main><script>
+const palette=document.querySelector('#palette'),notice=document.querySelector('#notice')
+function paint(colors){
+ palette.replaceChildren();notice.textContent=''
+ for(const color of colors){
+ const b=document.createElement('button'),s=document.createElement('span')
+ b.style.background=color;s.textContent=color;b.append(s);palette.append(b)
+ b.onclick=async()=>{try{await navigator.clipboard.writeText(color);notice.textContent=color+' copiado'}catch{prompt('Copie o código HEX',color)}}
+ }
+}
+paint(['#B3FA52','#60E3A0','#54CCDB','#7887FA','#C09BFF'])
+document.querySelector('#generate').onclick=()=>paint(Array.from({length:5},()=> '#'+Math.floor(Math.random()*16777216).toString(16).padStart(6,'0').toUpperCase()))
+</script></body></html>
