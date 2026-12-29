@@ -138,14 +138,14 @@ dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}
 .otp{font:600 1.65rem var(--mono);text-align:center;letter-spacing:.4em;color:var(--green)}#change{display:block;margin:16px auto;color:var(--dim)}
 
 
-#projetos,.about{padding:48px 0;border-top:1px solid #292c30;scroll-margin-top:20px}.about p{max-width:720px}.tag+h2{margin-top:14px}#palette{display:grid;grid-template-columns:repeat(5,1fr);margin:24px 0;gap:8px}#palette button{height:170px;border-radius:12px;display:grid;align-items:end;padding:12px}#palette span{background:#101114;color:white;font:1rem Consolas,monospace;border-radius:7px;padding:9px}#notice{color:var(--green)}.choices a{padding:15px 18px}
-@media(max-width:620px){#palette{grid-template-columns:1fr}#palette button{height:66px;justify-items:start;align-items:center}.choices a,header a.secondary{padding:12px;font-size:.86rem}.choices{flex-wrap:wrap}}
+.about{padding:48px 0;border-top:1px solid #292c30;scroll-margin-top:20px}.about p{max-width:720px}.tag+h2{margin-top:14px}.choices a{padding:15px 18px}
+@media(max-width:620px){.choices a,header a.secondary{padding:12px;font-size:.86rem}.choices{flex-wrap:wrap}}
 </style></head><body><main><div class="landing" id="inicio"><div class="wrap">
  <header class="row"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg><span>Malus<em>Projects</em></span></div><div class="links"><a href="#inicio">Início</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></div><a class="secondary" href="https://malusprojects-production.up.railway.app/">Portal de membros</a></header>
  <section class="splash"><div class="copy"><div class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 6l6 6-6 6 M12 18h8"/></svg> Portal do desenvolvedor</div>
  <h1>Explore meus<br><em>projetos.</em></h1>
- <p>Desenvolvo ferramentas para quem cria interfaces e escreve código. Experimente o PixelKit aqui e conheça o portal onde publico as versões dos meus aplicativos.</p>
- <div class="choices"><a class="primary" href="#projetos">Ver projetos</a><a class="secondary" href="https://malusprojects-production.up.railway.app/">Acessar portal</a></div></div>
+ <p>Aqui compartilho os aplicativos e ferramentas que desenvolvo. Explore o código, baixe versões e participe do desenvolvimento com sugestões e relatos de erros.</p>
+ <div class="choices"><a class="primary" href="https://malusprojects-production.up.railway.app/">Acessar projetos</a><a class="secondary" href="#como">Como funciona</a></div></div>
  <div class="visual"><svg class="machine" viewBox="0 0 640 550" fill="none" aria-hidden="true">
  <defs>
  <linearGradient id="metal"><stop stop-color="#43484a"/><stop offset=".035" stop-color="#232629"/><stop offset=".44" stop-color="#101214"/><stop offset=".50" stop-color="#303437"/><stop offset=".57" stop-color="#16191a"/><stop offset=".95" stop-color="#07090a"/><stop offset="1" stop-color="#404547"/></linearGradient>
@@ -167,8 +167,7 @@ dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}
  <g class="lid"><use href="#plate" y="6"/><path d="M110 178 Q84 164 110 150 L298 48 Q320 36 342 48 L530 150 Q556 164 530 178 L342 280 Q320 292 298 280Z" transform="translate(32 22) scale(.9)" stroke="#eff" opacity=".2"/>
  <g transform="matrix(1 .54 -1 .54 320 170)" stroke="#b3ff45" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
  <path id="code" d="M-38 -31L-70 0 -38 31M16 -49L-16 49M38 -31L70 0 38 31"/><use href="#code" filter="url(#shine)" opacity=".6"/></g></g></g></svg></div></section>
- <section id="projetos"><div class="tag">JavaScript · Ferramenta de design</div><h2>PixelKit</h2><p>Teste combinações de cores para sua próxima interface. Clique numa cor para copiar o código HEX.</p><div id="palette"></div><div class="row"><button class="primary" id="generate">Nova paleta</button><span id="notice" role="status"></span></div></section>
-<section class="about"><div class="tag">Node.js · SQLite</div><h2>MalusProjects</h2><p>Criei este portal para distribuir meus aplicativos e conversar com quem os usa. Cada projeto reúne instruções, arquivos de código e versões anteriores. A área de membros exige uma conta verificada por e-mail.</p></section><section id="como" class="features">
+ <section class="about"><div class="tag">Node.js · SQLite</div><h2>MalusProjects</h2><p>Criei este portal para distribuir meus aplicativos e conversar com quem os usa. Cada projeto reúne instruções, arquivos de código e versões anteriores. A área de membros exige uma conta verificada por e-mail.</p></section><section id="como" class="features">
  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 5h7l2 3h11v12H2Z"/></svg><h3>Explore o código</h3><p>Leia o README, navegue pelos arquivos publicados e acompanhe as alterações de cada projeto.</p></div>
  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg><h3>Baixe os arquivos</h3><p>Confira a versão e faça o download pelo portal ou pelo link indicado no projeto.</p></div>
  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4v6h6 M3 10a9 9 0 1 1 1 7 M12 7v5l4 2"/></svg><h3>Participe das discussões</h3><p>Abra uma issue para sugerir melhorias, tirar dúvidas ou relatar um erro. Acompanhe as respostas no projeto.</p></div>
@@ -177,16 +176,4 @@ dialog::backdrop{background:#000b;backdrop-filter:blur(9px)}
  <details><summary>Como faço para acessar os projetos?</summary><p>No portal de membros, selecione Criar conta e informe um e-mail e uma senha de pelo menos 10 caracteres. Confirme o código enviado por e-mail. Se já tem uma conta, clique em Entrar.</p></details>
  <details><summary>Preciso instalar o MalusProjects?</summary><p>Você acessa o portal pelo navegador. Cada aplicativo tem seus próprios requisitos. Consulte os detalhes do projeto antes de baixar.</p></details>
  <details><summary>Como sei se há uma nova versão?</summary><p>No portal de membros, consulte as publicações em Atualizações e compare a versão indicada no catálogo com a que você usa.</p></details></section>
- <footer class="row"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg><span>Malus<em>Projects</em></span></div><a href="#inicio">Voltar ao início</a></footer></div></div></main><script>
-const palette=document.querySelector('#palette'),notice=document.querySelector('#notice')
-function paint(colors){
- palette.replaceChildren();notice.textContent=''
- for(const color of colors){
- const b=document.createElement('button'),s=document.createElement('span')
- b.style.background=color;s.textContent=color;b.append(s);palette.append(b)
- b.onclick=async()=>{try{await navigator.clipboard.writeText(color);notice.textContent=color+' copiado'}catch{prompt('Copie o código HEX',color)}}
- }
-}
-paint(['#B3FA52','#60E3A0','#54CCDB','#7887FA','#C09BFF'])
-document.querySelector('#generate').onclick=()=>paint(Array.from({length:5},()=> '#'+Math.floor(Math.random()*16777216).toString(16).padStart(6,'0').toUpperCase()))
-</script></body></html>
+ <footer class="row"><div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg><span>Malus<em>Projects</em></span></div><a href="#inicio">Voltar ao início</a></footer></div></div></main></body></html>
